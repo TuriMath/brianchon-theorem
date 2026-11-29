@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+7dc6ed22de09ceb1ac1db91acc8001c0c427612caebffe96529623ceec86c9ea  Theorems/BrianchonTheorem/A.lean
+c22491778ba5c54ac6e769834fd33425b9ee4ac5facd26c8ac0f44725740cfab  Theorems/BrianchonTheorem/B.lean
+754dc99d5658c2940ea00c1103dcfdefbbe7af120b16227db473ec302b4581f1  Theorems/BrianchonTheorem/Equiv.lean
