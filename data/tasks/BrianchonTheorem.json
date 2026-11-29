@@ -1,0 +1,14 @@
+{
+  "slug": "BrianchonTheorem",
+  "issue": "TuriMath/brianchon-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia 'Brianchon's theorem'; Coxeter, Projective Geometry, Thm 9.15; C. J. Brianchon (1806)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Matrix.adjugate_mul", "Matrix.mul_adjugate", "Matrix.adjugate_transpose", "Matrix.exists_mulVec_eq_zero_iff", "Matrix.det_succ_row_zero", "Matrix.smul_mulVec", "dotProduct_self_eq_zero"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof via the dual Pascal identity: with covectors l_i = M p_i and N = adj M (the dual conic), the diagonal-concurrency 3x3 determinant equals minus the 6x6 determinant of quadratic monomials of the l_i (polynomial identity, ring), which vanishes since the coefficient vector of N is a nonzero null vector. Distinctness of opposite vertices uses that three distinct points of a nondegenerate conic are never collinear. Statement B is proved and transported to A via the locked equivalence. Hard part: expanding the 6x6 determinant symbolically (simp with a raised maxSteps, then ring; ~27s)."
+}

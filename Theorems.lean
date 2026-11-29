@@ -3,3 +3,4 @@
 import Theorems.BrianchonTheorem.A
 import Theorems.BrianchonTheorem.B
 import Theorems.BrianchonTheorem.Equiv
+import Theorems.BrianchonTheorem.Proof
