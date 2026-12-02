@@ -1,8 +1,8 @@
 # Brianchon's theorem
 
-**Statement.** If a hexagon is circumscribed about a conic, its three long diagonals meet in one point.
+**Statement.** If a hexagon is circumscribed about a non-degenerate conic in the real projective plane, its three principal diagonals (joining opposite vertices) pass through one point. The point may lie at infinity; degenerate conics and other fields are not covered.
 
-**Source.** Wikipedia, "Brianchon's theorem".
+**Source.** Wikipedia, "Brianchon's theorem"; Coxeter, *Projective Geometry*, Thm 9.15; C. J. Brianchon (1806).
 
 **Status.** verified, Tier 3.
 
